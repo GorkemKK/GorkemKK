@@ -43,4 +43,4 @@ I'm a passionate Software Developer who loves building modern, lightweight, and 
 ###  Let's Connect!
 
 * **Email:** gk0511gk@gmail.com
-*(You can add your LinkedIn or Portfolio links here)*
+* 
