@@ -31,16 +31,6 @@ I'm a passionate Software Developer who loves building modern, lightweight, and 
 
 ---
 
-###  GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=GorkemKK&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GorkemKK&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
-</div>
-
----
-
 ###  Let's Connect!
 
 * **Email:** gk0511gk@gmail.com
-* 
