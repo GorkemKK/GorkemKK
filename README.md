@@ -1,9 +1,3 @@
-### Hi there, I'm Görkem! 
-
-I'm a passionate Software Developer who loves building modern, lightweight, and user-centric applications. I specialize in frontend technologies and desktop application development.
-
----
-
 ###  Tech Stack & Tools
 
 **Languages:**
@@ -28,9 +22,3 @@ I'm a passionate Software Developer who loves building modern, lightweight, and 
 ###  Featured Projects
 
 * **[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A highly optimized, bilingual (EN/TR) desktop application built with Electron, React, and Tailwind CSS. It features a custom singleton API queue mechanism to track live streamers efficiently without high resource consumption.
-
----
-
-###  Let's Connect!
-
-* **Email:** gk0511gk@gmail.com
