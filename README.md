@@ -44,4 +44,4 @@
 
 **[ESP32 & Firebase Environment Monitoring](https://github.com/GorkemKK/esp32-firebase-ortam-izleme):** An IoT environment monitoring and remote control system built with ESP32, a DHT11 sensor and Firebase Realtime Database. Sends temperature and humidity readings every 2 seconds and lets you switch the onboard LED (GPIO 2) from a web dashboard; the ESP32 polls the LED state every 2 seconds.
 
-**[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A bilingual (EN/TR) Windows desktop app built with Electron, React and Tailwind CSS. Uses a pool of hidden browser windows and a request queue to track live streamers with low resource usage.
+**[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A lightweight bilingual (EN/TR) Windows desktop app built with Tauri v2, Rust, React and Tailwind CSS. Runs quietly in the system tray (~13 MB RAM) with game-safe transparent notifications, embedded sounds and GitHub auto-updates.
