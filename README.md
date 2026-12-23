@@ -34,12 +34,14 @@
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
----
-
 ### Featured Projects
 
-* **[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
-* **[Super Market](https://github.com/GorkemKK/super-market) ([Live Demo](https://gorkemkk.github.io/super-market/)):** A full-stack e-commerce REST API and web application built with Java, Spring Boot 3, Spring Security (JWT) and Spring Data JPA. Supports role-based product management, persistent per-user shopping carts, and an embedded H2 database with an optional MySQL profile.
-* **[OtonomSimulasyon](https://github.com/GorkemKK/OtonomSimulasyon) ([Live Demo](https://gorkemkk.github.io/OtonomSimulasyon/src/menu.html)):** An Electron & HTML5 Canvas autonomous vehicle simulation based on Radu Mariescu-Istodor's open-source Self-Driving Car series. A feedforward neural network is trained with a genetic algorithm (crossover, mutation, elitism). Extended with a 13-ray sensor system, Dijkstra-based route rewards, sensor-equipped AI traffic, live neural network and learning-curve visualization, a free-drive mode and an OpenStreetMap-capable world editor.
-* **[ESP32 & Firebase Environment Monitoring](https://github.com/GorkemKK/esp32-firebase-ortam-izleme):** An IoT environment monitoring and remote control system built with ESP32, a DHT11 sensor and Firebase Realtime Database. Sends temperature and humidity readings every 2 seconds and lets you switch the onboard LED (GPIO 2) from a web dashboard; the ESP32 polls the LED state every 2 seconds.
-* **[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A bilingual (EN/TR) Windows desktop app built with Electron, React and Tailwind CSS. Uses a pool of hidden browser windows and a request queue to track live streamers with low resource usage.
+**[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
+
+**[Super Market](https://github.com/GorkemKK/super-market) ([Live Demo](https://gorkemkk.github.io/super-market/)):** A full-stack e-commerce REST API and web application built with Java, Spring Boot 3, Spring Security (JWT) and Spring Data JPA. Supports role-based product management, persistent per-user shopping carts, and an embedded H2 database with an optional MySQL profile.
+
+**[OtonomSimulasyon](https://github.com/GorkemKK/OtonomSimulasyon) ([Live Demo](https://gorkemkk.github.io/OtonomSimulasyon/src/menu.html)):** An Electron & HTML5 Canvas autonomous vehicle simulation based on Radu Mariescu-Istodor's open-source Self-Driving Car series. A feedforward neural network is trained with a genetic algorithm (crossover, mutation, elitism). Extended with a 13-ray sensor system, Dijkstra-based route rewards, sensor-equipped AI traffic, live neural network and learning-curve visualization, a free-drive mode and an OpenStreetMap-capable world editor.
+
+**[ESP32 & Firebase Environment Monitoring](https://github.com/GorkemKK/esp32-firebase-ortam-izleme):** An IoT environment monitoring and remote control system built with ESP32, a DHT11 sensor and Firebase Realtime Database. Sends temperature and humidity readings every 2 seconds and lets you switch the onboard LED (GPIO 2) from a web dashboard; the ESP32 polls the LED state every 2 seconds.
+
+**[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A bilingual (EN/TR) Windows desktop app built with Electron, React and Tailwind CSS. Uses a pool of hidden browser windows and a request queue to track live streamers with low resource usage.
