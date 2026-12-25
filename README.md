@@ -12,7 +12,7 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
 
 *Frameworks & Libraries:*
 ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF)
@@ -38,7 +38,7 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ### Featured Projects
-**[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
+**[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, MIRO vendor invoices, F-28/F-53 payments, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
 
 **[Super Market](https://github.com/GorkemKK/super-market) ([Live Demo](https://gorkemkk.github.io/super-market/)):** A full-stack e-commerce REST API and web application built with Java, Spring Boot 3, Spring Security (JWT) and Spring Data JPA. Supports role-based product management, persistent per-user shopping carts, and an embedded H2 database with an optional MySQL profile.
 
@@ -48,4 +48,4 @@
 
 **[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A lightweight bilingual (EN/TR) Windows desktop app built with Tauri v2, Rust, React and Tailwind CSS. Runs quietly in the system tray (~13 MB RAM) with game-safe transparent notifications, embedded sounds and GitHub auto-updates.
 
-**[Wirewarden](https://github.com/GorkemKK/wirewarden):** A lightweight single-binary network monitor and passive IDS written in Rust (Axum, Tokio, SQLite). Includes an embedded bilingual (EN/TR) web dashboard with Light/Dark themes, offline 250-prefix OUI vendor detection, drag-and-drop PCAP/PCAPNG analysis, custom rules, allowlists, webhooks (Discord/Slack/Telegram), and optional live interface capture on Linux.
+**[Wirewarden](https://github.com/GorkemKK/wirewarden):** A lightweight single-binary network monitor and passive IDS written in Rust (Axum, Tokio, SQLite). Includes an embedded bilingual (EN/TR) web dashboard with Light/Dark themes, offline 250-prefix OUI vendor detection, drag-and-drop PCAP/PCAPNG analysis, custom rules, allowlists, webhooks (Discord/Slack/Telegram), and optional live interface capture on Linux/macOS.
