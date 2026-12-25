@@ -6,6 +6,7 @@
 **Basic / Project Experience:**
 
 *Languages:*
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -14,6 +15,7 @@
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 *Frameworks & Libraries:*
+![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF)
 ![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
@@ -27,6 +29,7 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Vitest](https://img.shields.io/badge/vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -35,6 +38,8 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ### Featured Projects
+
+**[Wirewarden](https://github.com/GorkemKK/wirewarden) ([Releases](https://github.com/GorkemKK/wirewarden/releases/latest)):** A lightweight single-binary network monitor and passive IDS written in Rust (Axum, Tokio, SQLite). Includes an embedded bilingual (EN/TR) web dashboard with Light/Dark themes, offline 250-prefix OUI vendor detection, drag-and-drop PCAP/PCAPNG analysis, custom rules, allowlists, webhooks (Discord/Slack/Telegram), and optional live interface capture on Linux.
 
 **[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
 
