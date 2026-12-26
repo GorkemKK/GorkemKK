@@ -42,8 +42,6 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ### Featured Projects
-**[HireTrack API](https://github.com/GorkemKK/hiretrack-api):** A security-hardened, full-stack job application tracker built with FastAPI, PostgreSQL 16, async SQLAlchemy 2, Alembic, and a Streamlit editorial dashboard. Features Argon2 + PyJWT authentication with server-side token revocation, rate limiting, atomic status transitions, strict per-user isolation, 123 tests (97% coverage), digest-pinned Docker Compose with network segmentation, and GitHub Actions CI.
-
 **[SAPForge](https://github.com/GorkemKK/SAPForge) ([Live Demo](https://sapforge.onrender.com)):** A web-based ERP configurator that generates a standalone, modular SAP-style ERP (React, TypeScript, Node.js, SQLite/PostgreSQL). Includes a double-entry ledger, MIGO stock movements, MIRO vendor invoices, F-28/F-53 payments, e-Fatura UBL-TR draft export, safe reversals, and a live sandbox.
 
 **[Super Market](https://github.com/GorkemKK/super-market) ([Live Demo](https://gorkemkk.github.io/super-market/)):** A full-stack e-commerce REST API and web application built with Java, Spring Boot 3, Spring Security (JWT) and Spring Data JPA. Supports role-based product management, persistent per-user shopping carts, and an embedded H2 database with an optional MySQL profile.
@@ -55,3 +53,5 @@
 **[Kick Notifier Pro](https://github.com/GorkemKK/kick-notifier-pro):** A lightweight bilingual (EN/TR) Windows desktop app built with Tauri v2, Rust, React and Tailwind CSS. Runs quietly in the system tray (~13 MB RAM) with game-safe transparent notifications, embedded sounds and GitHub auto-updates.
 
 **[Wirewarden](https://github.com/GorkemKK/wirewarden):** A lightweight single-binary network monitor and passive IDS written in Rust (Axum, Tokio, SQLite). Includes an embedded bilingual (EN/TR) web dashboard with Light/Dark themes, offline 250-prefix OUI vendor detection, drag-and-drop PCAP/PCAPNG analysis, custom rules, allowlists, webhooks (Discord/Slack/Telegram), and optional live interface capture on Linux/macOS.
+
+**[HireTrack API](https://github.com/GorkemKK/hiretrack-api):** A security-hardened, full-stack job application tracker built with FastAPI, PostgreSQL 16, async SQLAlchemy 2, Alembic, and a Streamlit editorial dashboard. Features Argon2 + PyJWT authentication with server-side token revocation, rate limiting, atomic status transitions, strict per-user isolation, 123 tests (97% coverage), digest-pinned Docker Compose with network segmentation, and GitHub Actions CI.
